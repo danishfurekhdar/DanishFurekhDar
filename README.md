@@ -4,7 +4,7 @@
 💡 Working on strong-field ionization, above-threshold ionization (ATI), and quantum electron dynamics  
 📚 Passionate about theoretical physics, saddle point methods, and laser-matter interaction  
 🧠 Interested in AI applications in physics and computational quantum mechanics  
-🌍 From Kashmir 🇮🇳 | Based in Germany 🇩🇪  
+🌍 From Kashmir 🇮🇳 | lived in Germany 🇩🇪 | based in Shanghai, China 🇨🇳  
 
 ---
 
